@@ -1,4 +1,4 @@
-def bfs(graph, start_node):
+def dfs(graph, start_node):
     visited = []
     stack = [start_node]
 
@@ -35,4 +35,4 @@ for i in range(num_edges):
 start = input("enter the starting node: ")
 print(f"\n your graph dictionary: {students_graph}")
 print("starting BFS traversal from node:")
-print(bfs(students_graph, start))
+print(dfs(students_graph, start))
